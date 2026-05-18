@@ -1,0 +1,19 @@
+# Credenciais 
+.env
+
+# Build outputs
+bin/
+obj/
+
+# Arquivos de configuração de IDEs
+.vscode/
+.idea/
+*.user
+*.suo
+
+# NuGet packages (são restaurados automaticamente)
+packages/
+*.nupkg
+
+# Logs
+*.log
